@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "tkwii"
+version = "0.1.0"
+description = "Mario Kart Wii bot built with PyTorch"
+authors = ["Arvind Kasiliya <arvind@kasiliya.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pygame = "^2.5.2"
+torch = "^2.1.2"
+numpy = "^1.26.2"
+pyautogui = "^0.9.54"
+pyobjc = {extras = ["allbindings"], version = "^10.1"}
+mss = "^9.0.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
