@@ -573,157 +573,157 @@ files = [
 
 [package.dependencies]
 pyobjc-core = "10.1"
-pyobjc-framework-Accessibility = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-Accounts = {version = "10.1", optional = true, markers = "platform_release >= \"12.0\" or extra == \"allbindings\""}
+pyobjc-framework-Accessibility = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-Accounts = {version = "10.1", markers = "platform_release >= \"12.0\""}
 pyobjc-framework-AddressBook = "10.1"
-pyobjc-framework-AdServices = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-AdSupport = {version = "10.1", optional = true, markers = "platform_release >= \"18.0\" or extra == \"allbindings\""}
+pyobjc-framework-AdServices = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-AdSupport = {version = "10.1", markers = "platform_release >= \"18.0\""}
 pyobjc-framework-AppleScriptKit = "10.1"
-pyobjc-framework-AppleScriptObjC = {version = "10.1", optional = true, markers = "platform_release >= \"10.0\" or extra == \"allbindings\""}
+pyobjc-framework-AppleScriptObjC = {version = "10.1", markers = "platform_release >= \"10.0\""}
 pyobjc-framework-ApplicationServices = "10.1"
-pyobjc-framework-AppTrackingTransparency = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-AudioVideoBridging = {version = "10.1", optional = true, markers = "platform_release >= \"12.0\" or extra == \"allbindings\""}
-pyobjc-framework-AuthenticationServices = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-AutomaticAssessmentConfiguration = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
+pyobjc-framework-AppTrackingTransparency = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-AudioVideoBridging = {version = "10.1", markers = "platform_release >= \"12.0\""}
+pyobjc-framework-AuthenticationServices = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-AutomaticAssessmentConfiguration = {version = "10.1", markers = "platform_release >= \"19.0\""}
 pyobjc-framework-Automator = "10.1"
-pyobjc-framework-AVFoundation = {version = "10.1", optional = true, markers = "platform_release >= \"11.0\" or extra == \"allbindings\""}
-pyobjc-framework-AVKit = {version = "10.1", optional = true, markers = "platform_release >= \"13.0\" or extra == \"allbindings\""}
-pyobjc-framework-AVRouting = {version = "10.1", optional = true, markers = "platform_release >= \"22.0\" or extra == \"allbindings\""}
-pyobjc-framework-BackgroundAssets = {version = "10.1", optional = true, markers = "platform_release >= \"22.0\" or extra == \"allbindings\""}
-pyobjc-framework-BusinessChat = {version = "10.1", optional = true, markers = "platform_release >= \"18.0\" or extra == \"allbindings\""}
-pyobjc-framework-CalendarStore = {version = "10.1", optional = true, markers = "platform_release >= \"9.0\" or extra == \"allbindings\""}
-pyobjc-framework-CallKit = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
+pyobjc-framework-AVFoundation = {version = "10.1", markers = "platform_release >= \"11.0\""}
+pyobjc-framework-AVKit = {version = "10.1", markers = "platform_release >= \"13.0\""}
+pyobjc-framework-AVRouting = {version = "10.1", markers = "platform_release >= \"22.0\""}
+pyobjc-framework-BackgroundAssets = {version = "10.1", markers = "platform_release >= \"22.0\""}
+pyobjc-framework-BusinessChat = {version = "10.1", markers = "platform_release >= \"18.0\""}
+pyobjc-framework-CalendarStore = {version = "10.1", markers = "platform_release >= \"9.0\""}
+pyobjc-framework-CallKit = {version = "10.1", markers = "platform_release >= \"20.0\""}
 pyobjc-framework-CFNetwork = "10.1"
-pyobjc-framework-Cinematic = {version = "10.1", optional = true, markers = "platform_release >= \"23.0\" or extra == \"allbindings\""}
-pyobjc-framework-ClassKit = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-CloudKit = {version = "10.1", optional = true, markers = "platform_release >= \"14.0\" or extra == \"allbindings\""}
+pyobjc-framework-Cinematic = {version = "10.1", markers = "platform_release >= \"23.0\""}
+pyobjc-framework-ClassKit = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-CloudKit = {version = "10.1", markers = "platform_release >= \"14.0\""}
 pyobjc-framework-Cocoa = "10.1"
-pyobjc-framework-Collaboration = {version = "10.1", optional = true, markers = "platform_release >= \"9.0\" or extra == \"allbindings\""}
-pyobjc-framework-ColorSync = {version = "10.1", optional = true, markers = "platform_release >= \"17.0\" or extra == \"allbindings\""}
-pyobjc-framework-Contacts = {version = "10.1", optional = true, markers = "platform_release >= \"15.0\" or extra == \"allbindings\""}
-pyobjc-framework-ContactsUI = {version = "10.1", optional = true, markers = "platform_release >= \"15.0\" or extra == \"allbindings\""}
+pyobjc-framework-Collaboration = {version = "10.1", markers = "platform_release >= \"9.0\""}
+pyobjc-framework-ColorSync = {version = "10.1", markers = "platform_release >= \"17.0\""}
+pyobjc-framework-Contacts = {version = "10.1", markers = "platform_release >= \"15.0\""}
+pyobjc-framework-ContactsUI = {version = "10.1", markers = "platform_release >= \"15.0\""}
 pyobjc-framework-CoreAudio = "10.1"
 pyobjc-framework-CoreAudioKit = "10.1"
-pyobjc-framework-CoreBluetooth = {version = "10.1", optional = true, markers = "platform_release >= \"14.0\" or extra == \"allbindings\""}
+pyobjc-framework-CoreBluetooth = {version = "10.1", markers = "platform_release >= \"14.0\""}
 pyobjc-framework-CoreData = "10.1"
-pyobjc-framework-CoreHaptics = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-CoreLocation = {version = "10.1", optional = true, markers = "platform_release >= \"10.0\" or extra == \"allbindings\""}
-pyobjc-framework-CoreMedia = {version = "10.1", optional = true, markers = "platform_release >= \"11.0\" or extra == \"allbindings\""}
-pyobjc-framework-CoreMediaIO = {version = "10.1", optional = true, markers = "platform_release >= \"11.0\" or extra == \"allbindings\""}
+pyobjc-framework-CoreHaptics = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-CoreLocation = {version = "10.1", markers = "platform_release >= \"10.0\""}
+pyobjc-framework-CoreMedia = {version = "10.1", markers = "platform_release >= \"11.0\""}
+pyobjc-framework-CoreMediaIO = {version = "10.1", markers = "platform_release >= \"11.0\""}
 pyobjc-framework-CoreMIDI = "10.1"
-pyobjc-framework-CoreML = {version = "10.1", optional = true, markers = "platform_release >= \"17.0\" or extra == \"allbindings\""}
-pyobjc-framework-CoreMotion = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
+pyobjc-framework-CoreML = {version = "10.1", markers = "platform_release >= \"17.0\""}
+pyobjc-framework-CoreMotion = {version = "10.1", markers = "platform_release >= \"19.0\""}
 pyobjc-framework-CoreServices = "10.1"
-pyobjc-framework-CoreSpotlight = {version = "10.1", optional = true, markers = "platform_release >= \"17.0\" or extra == \"allbindings\""}
+pyobjc-framework-CoreSpotlight = {version = "10.1", markers = "platform_release >= \"17.0\""}
 pyobjc-framework-CoreText = "10.1"
-pyobjc-framework-CoreWLAN = {version = "10.1", optional = true, markers = "platform_release >= \"10.0\" or extra == \"allbindings\""}
-pyobjc-framework-CryptoTokenKit = {version = "10.1", optional = true, markers = "platform_release >= \"14.0\" or extra == \"allbindings\""}
-pyobjc-framework-DataDetection = {version = "10.1", optional = true, markers = "platform_release >= \"21.0\" or extra == \"allbindings\""}
-pyobjc-framework-DeviceCheck = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-DictionaryServices = {version = "10.1", optional = true, markers = "platform_release >= \"9.0\" or extra == \"allbindings\""}
+pyobjc-framework-CoreWLAN = {version = "10.1", markers = "platform_release >= \"10.0\""}
+pyobjc-framework-CryptoTokenKit = {version = "10.1", markers = "platform_release >= \"14.0\""}
+pyobjc-framework-DataDetection = {version = "10.1", markers = "platform_release >= \"21.0\""}
+pyobjc-framework-DeviceCheck = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-DictionaryServices = {version = "10.1", markers = "platform_release >= \"9.0\""}
 pyobjc-framework-DiscRecording = "10.1"
 pyobjc-framework-DiscRecordingUI = "10.1"
 pyobjc-framework-DiskArbitration = "10.1"
 pyobjc-framework-DVDPlayback = "10.1"
-pyobjc-framework-EventKit = {version = "10.1", optional = true, markers = "platform_release >= \"12.0\" or extra == \"allbindings\""}
+pyobjc-framework-EventKit = {version = "10.1", markers = "platform_release >= \"12.0\""}
 pyobjc-framework-ExceptionHandling = "10.1"
-pyobjc-framework-ExecutionPolicy = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-ExtensionKit = {version = "10.1", optional = true, markers = "platform_release >= \"22.0\" or extra == \"allbindings\""}
-pyobjc-framework-ExternalAccessory = {version = "10.1", optional = true, markers = "platform_release >= \"17.0\" or extra == \"allbindings\""}
-pyobjc-framework-FileProvider = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-FileProviderUI = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-FinderSync = {version = "10.1", optional = true, markers = "platform_release >= \"14.0\" or extra == \"allbindings\""}
-pyobjc-framework-FSEvents = {version = "10.1", optional = true, markers = "platform_release >= \"9.0\" or extra == \"allbindings\""}
-pyobjc-framework-GameCenter = {version = "10.1", optional = true, markers = "platform_release >= \"12.0\" or extra == \"allbindings\""}
-pyobjc-framework-GameController = {version = "10.1", optional = true, markers = "platform_release >= \"13.0\" or extra == \"allbindings\""}
-pyobjc-framework-GameKit = {version = "10.1", optional = true, markers = "platform_release >= \"12.0\" or extra == \"allbindings\""}
-pyobjc-framework-GameplayKit = {version = "10.1", optional = true, markers = "platform_release >= \"15.0\" or extra == \"allbindings\""}
-pyobjc-framework-HealthKit = {version = "10.1", optional = true, markers = "platform_release >= \"22.0\" or extra == \"allbindings\""}
-pyobjc-framework-ImageCaptureCore = {version = "10.1", optional = true, markers = "platform_release >= \"10.0\" or extra == \"allbindings\""}
-pyobjc-framework-InputMethodKit = {version = "10.1", optional = true, markers = "platform_release >= \"9.0\" or extra == \"allbindings\""}
+pyobjc-framework-ExecutionPolicy = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-ExtensionKit = {version = "10.1", markers = "platform_release >= \"22.0\""}
+pyobjc-framework-ExternalAccessory = {version = "10.1", markers = "platform_release >= \"17.0\""}
+pyobjc-framework-FileProvider = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-FileProviderUI = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-FinderSync = {version = "10.1", markers = "platform_release >= \"14.0\""}
+pyobjc-framework-FSEvents = {version = "10.1", markers = "platform_release >= \"9.0\""}
+pyobjc-framework-GameCenter = {version = "10.1", markers = "platform_release >= \"12.0\""}
+pyobjc-framework-GameController = {version = "10.1", markers = "platform_release >= \"13.0\""}
+pyobjc-framework-GameKit = {version = "10.1", markers = "platform_release >= \"12.0\""}
+pyobjc-framework-GameplayKit = {version = "10.1", markers = "platform_release >= \"15.0\""}
+pyobjc-framework-HealthKit = {version = "10.1", markers = "platform_release >= \"22.0\""}
+pyobjc-framework-ImageCaptureCore = {version = "10.1", markers = "platform_release >= \"10.0\""}
+pyobjc-framework-InputMethodKit = {version = "10.1", markers = "platform_release >= \"9.0\""}
 pyobjc-framework-InstallerPlugins = "10.1"
-pyobjc-framework-InstantMessage = {version = "10.1", optional = true, markers = "platform_release >= \"9.0\" or extra == \"allbindings\""}
-pyobjc-framework-Intents = {version = "10.1", optional = true, markers = "platform_release >= \"16.0\" or extra == \"allbindings\""}
-pyobjc-framework-IntentsUI = {version = "10.1", optional = true, markers = "platform_release >= \"21.0\" or extra == \"allbindings\""}
+pyobjc-framework-InstantMessage = {version = "10.1", markers = "platform_release >= \"9.0\""}
+pyobjc-framework-Intents = {version = "10.1", markers = "platform_release >= \"16.0\""}
+pyobjc-framework-IntentsUI = {version = "10.1", markers = "platform_release >= \"21.0\""}
 pyobjc-framework-IOBluetooth = "10.1"
 pyobjc-framework-IOBluetoothUI = "10.1"
-pyobjc-framework-IOSurface = {version = "10.1", optional = true, markers = "platform_release >= \"10.0\" or extra == \"allbindings\""}
-pyobjc-framework-iTunesLibrary = {version = "10.1", optional = true, markers = "platform_release >= \"10.0\" or extra == \"allbindings\""}
-pyobjc-framework-KernelManagement = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
+pyobjc-framework-IOSurface = {version = "10.1", markers = "platform_release >= \"10.0\""}
+pyobjc-framework-iTunesLibrary = {version = "10.1", markers = "platform_release >= \"10.0\""}
+pyobjc-framework-KernelManagement = {version = "10.1", markers = "platform_release >= \"20.0\""}
 pyobjc-framework-LatentSemanticMapping = "10.1"
 pyobjc-framework-LaunchServices = "10.1"
-pyobjc-framework-libdispatch = {version = "10.1", optional = true, markers = "platform_release >= \"12.0\" or extra == \"allbindings\""}
-pyobjc-framework-libxpc = {version = "10.1", optional = true, markers = "platform_release >= \"12.0\" or extra == \"allbindings\""}
-pyobjc-framework-LinkPresentation = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-LocalAuthentication = {version = "10.1", optional = true, markers = "platform_release >= \"14.0\" or extra == \"allbindings\""}
-pyobjc-framework-LocalAuthenticationEmbeddedUI = {version = "10.1", optional = true, markers = "platform_release >= \"21.0\" or extra == \"allbindings\""}
-pyobjc-framework-MailKit = {version = "10.1", optional = true, markers = "platform_release >= \"21.0\" or extra == \"allbindings\""}
-pyobjc-framework-MapKit = {version = "10.1", optional = true, markers = "platform_release >= \"13.0\" or extra == \"allbindings\""}
-pyobjc-framework-MediaAccessibility = {version = "10.1", optional = true, markers = "platform_release >= \"13.0\" or extra == \"allbindings\""}
-pyobjc-framework-MediaLibrary = {version = "10.1", optional = true, markers = "platform_release >= \"13.0\" or extra == \"allbindings\""}
-pyobjc-framework-MediaPlayer = {version = "10.1", optional = true, markers = "platform_release >= \"16.0\" or extra == \"allbindings\""}
-pyobjc-framework-MediaToolbox = {version = "10.1", optional = true, markers = "platform_release >= \"13.0\" or extra == \"allbindings\""}
-pyobjc-framework-Metal = {version = "10.1", optional = true, markers = "platform_release >= \"15.0\" or extra == \"allbindings\""}
-pyobjc-framework-MetalFX = {version = "10.1", optional = true, markers = "platform_release >= \"22.0\" or extra == \"allbindings\""}
-pyobjc-framework-MetalKit = {version = "10.1", optional = true, markers = "platform_release >= \"15.0\" or extra == \"allbindings\""}
-pyobjc-framework-MetalPerformanceShaders = {version = "10.1", optional = true, markers = "platform_release >= \"17.0\" or extra == \"allbindings\""}
-pyobjc-framework-MetalPerformanceShadersGraph = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-MetricKit = {version = "10.1", optional = true, markers = "platform_release >= \"21.0\" or extra == \"allbindings\""}
-pyobjc-framework-MLCompute = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-ModelIO = {version = "10.1", optional = true, markers = "platform_release >= \"15.0\" or extra == \"allbindings\""}
-pyobjc-framework-MultipeerConnectivity = {version = "10.1", optional = true, markers = "platform_release >= \"14.0\" or extra == \"allbindings\""}
-pyobjc-framework-NaturalLanguage = {version = "10.1", optional = true, markers = "platform_release >= \"18.0\" or extra == \"allbindings\""}
-pyobjc-framework-NetFS = {version = "10.1", optional = true, markers = "platform_release >= \"10.0\" or extra == \"allbindings\""}
-pyobjc-framework-Network = {version = "10.1", optional = true, markers = "platform_release >= \"18.0\" or extra == \"allbindings\""}
-pyobjc-framework-NetworkExtension = {version = "10.1", optional = true, markers = "platform_release >= \"15.0\" or extra == \"allbindings\""}
-pyobjc-framework-NotificationCenter = {version = "10.1", optional = true, markers = "platform_release >= \"14.0\" or extra == \"allbindings\""}
-pyobjc-framework-OpenDirectory = {version = "10.1", optional = true, markers = "platform_release >= \"10.0\" or extra == \"allbindings\""}
+pyobjc-framework-libdispatch = {version = "10.1", markers = "platform_release >= \"12.0\""}
+pyobjc-framework-libxpc = {version = "10.1", markers = "platform_release >= \"12.0\""}
+pyobjc-framework-LinkPresentation = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-LocalAuthentication = {version = "10.1", markers = "platform_release >= \"14.0\""}
+pyobjc-framework-LocalAuthenticationEmbeddedUI = {version = "10.1", markers = "platform_release >= \"21.0\""}
+pyobjc-framework-MailKit = {version = "10.1", markers = "platform_release >= \"21.0\""}
+pyobjc-framework-MapKit = {version = "10.1", markers = "platform_release >= \"13.0\""}
+pyobjc-framework-MediaAccessibility = {version = "10.1", markers = "platform_release >= \"13.0\""}
+pyobjc-framework-MediaLibrary = {version = "10.1", markers = "platform_release >= \"13.0\""}
+pyobjc-framework-MediaPlayer = {version = "10.1", markers = "platform_release >= \"16.0\""}
+pyobjc-framework-MediaToolbox = {version = "10.1", markers = "platform_release >= \"13.0\""}
+pyobjc-framework-Metal = {version = "10.1", markers = "platform_release >= \"15.0\""}
+pyobjc-framework-MetalFX = {version = "10.1", markers = "platform_release >= \"22.0\""}
+pyobjc-framework-MetalKit = {version = "10.1", markers = "platform_release >= \"15.0\""}
+pyobjc-framework-MetalPerformanceShaders = {version = "10.1", markers = "platform_release >= \"17.0\""}
+pyobjc-framework-MetalPerformanceShadersGraph = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-MetricKit = {version = "10.1", markers = "platform_release >= \"21.0\""}
+pyobjc-framework-MLCompute = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-ModelIO = {version = "10.1", markers = "platform_release >= \"15.0\""}
+pyobjc-framework-MultipeerConnectivity = {version = "10.1", markers = "platform_release >= \"14.0\""}
+pyobjc-framework-NaturalLanguage = {version = "10.1", markers = "platform_release >= \"18.0\""}
+pyobjc-framework-NetFS = {version = "10.1", markers = "platform_release >= \"10.0\""}
+pyobjc-framework-Network = {version = "10.1", markers = "platform_release >= \"18.0\""}
+pyobjc-framework-NetworkExtension = {version = "10.1", markers = "platform_release >= \"15.0\""}
+pyobjc-framework-NotificationCenter = {version = "10.1", markers = "platform_release >= \"14.0\""}
+pyobjc-framework-OpenDirectory = {version = "10.1", markers = "platform_release >= \"10.0\""}
 pyobjc-framework-OSAKit = "10.1"
-pyobjc-framework-OSLog = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-PassKit = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-PencilKit = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-PHASE = {version = "10.1", optional = true, markers = "platform_release >= \"21.0\" or extra == \"allbindings\""}
-pyobjc-framework-Photos = {version = "10.1", optional = true, markers = "platform_release >= \"15.0\" or extra == \"allbindings\""}
-pyobjc-framework-PhotosUI = {version = "10.1", optional = true, markers = "platform_release >= \"15.0\" or extra == \"allbindings\""}
+pyobjc-framework-OSLog = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-PassKit = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-PencilKit = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-PHASE = {version = "10.1", markers = "platform_release >= \"21.0\""}
+pyobjc-framework-Photos = {version = "10.1", markers = "platform_release >= \"15.0\""}
+pyobjc-framework-PhotosUI = {version = "10.1", markers = "platform_release >= \"15.0\""}
 pyobjc-framework-PreferencePanes = "10.1"
-pyobjc-framework-PubSub = {version = "10.1", optional = true, markers = "platform_release >= \"9.0\" and platform_release < \"18.0\" or extra == \"allbindings\""}
-pyobjc-framework-PushKit = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
+pyobjc-framework-PubSub = {version = "10.1", markers = "platform_release >= \"9.0\" and platform_release < \"18.0\""}
+pyobjc-framework-PushKit = {version = "10.1", markers = "platform_release >= \"19.0\""}
 pyobjc-framework-Quartz = "10.1"
-pyobjc-framework-QuickLookThumbnailing = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-ReplayKit = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-SafariServices = {version = "10.1", optional = true, markers = "platform_release >= \"16.0\" or extra == \"allbindings\""}
-pyobjc-framework-SafetyKit = {version = "10.1", optional = true, markers = "platform_release >= \"22.0\" or extra == \"allbindings\""}
-pyobjc-framework-SceneKit = {version = "10.1", optional = true, markers = "platform_release >= \"11.0\" or extra == \"allbindings\""}
-pyobjc-framework-ScreenCaptureKit = {version = "10.1", optional = true, markers = "platform_release >= \"21.4\" or extra == \"allbindings\""}
+pyobjc-framework-QuickLookThumbnailing = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-ReplayKit = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-SafariServices = {version = "10.1", markers = "platform_release >= \"16.0\""}
+pyobjc-framework-SafetyKit = {version = "10.1", markers = "platform_release >= \"22.0\""}
+pyobjc-framework-SceneKit = {version = "10.1", markers = "platform_release >= \"11.0\""}
+pyobjc-framework-ScreenCaptureKit = {version = "10.1", markers = "platform_release >= \"21.4\""}
 pyobjc-framework-ScreenSaver = "10.1"
-pyobjc-framework-ScreenTime = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-ScriptingBridge = {version = "10.1", optional = true, markers = "platform_release >= \"9.0\" or extra == \"allbindings\""}
+pyobjc-framework-ScreenTime = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-ScriptingBridge = {version = "10.1", markers = "platform_release >= \"9.0\""}
 pyobjc-framework-SearchKit = "10.1"
 pyobjc-framework-Security = "10.1"
 pyobjc-framework-SecurityFoundation = "10.1"
 pyobjc-framework-SecurityInterface = "10.1"
-pyobjc-framework-SensitiveContentAnalysis = {version = "10.1", optional = true, markers = "platform_release >= \"23.0\" or extra == \"allbindings\""}
-pyobjc-framework-ServiceManagement = {version = "10.1", optional = true, markers = "platform_release >= \"10.0\" or extra == \"allbindings\""}
-pyobjc-framework-SharedWithYou = {version = "10.1", optional = true, markers = "platform_release >= \"22.0\" or extra == \"allbindings\""}
-pyobjc-framework-SharedWithYouCore = {version = "10.1", optional = true, markers = "platform_release >= \"22.0\" or extra == \"allbindings\""}
-pyobjc-framework-ShazamKit = {version = "10.1", optional = true, markers = "platform_release >= \"21.0\" or extra == \"allbindings\""}
-pyobjc-framework-Social = {version = "10.1", optional = true, markers = "platform_release >= \"12.0\" or extra == \"allbindings\""}
-pyobjc-framework-SoundAnalysis = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-Speech = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-SpriteKit = {version = "10.1", optional = true, markers = "platform_release >= \"13.0\" or extra == \"allbindings\""}
-pyobjc-framework-StoreKit = {version = "10.1", optional = true, markers = "platform_release >= \"11.0\" or extra == \"allbindings\""}
-pyobjc-framework-Symbols = {version = "10.1", optional = true, markers = "platform_release >= \"23.0\" or extra == \"allbindings\""}
+pyobjc-framework-SensitiveContentAnalysis = {version = "10.1", markers = "platform_release >= \"23.0\""}
+pyobjc-framework-ServiceManagement = {version = "10.1", markers = "platform_release >= \"10.0\""}
+pyobjc-framework-SharedWithYou = {version = "10.1", markers = "platform_release >= \"22.0\""}
+pyobjc-framework-SharedWithYouCore = {version = "10.1", markers = "platform_release >= \"22.0\""}
+pyobjc-framework-ShazamKit = {version = "10.1", markers = "platform_release >= \"21.0\""}
+pyobjc-framework-Social = {version = "10.1", markers = "platform_release >= \"12.0\""}
+pyobjc-framework-SoundAnalysis = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-Speech = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-SpriteKit = {version = "10.1", markers = "platform_release >= \"13.0\""}
+pyobjc-framework-StoreKit = {version = "10.1", markers = "platform_release >= \"11.0\""}
+pyobjc-framework-Symbols = {version = "10.1", markers = "platform_release >= \"23.0\""}
 pyobjc-framework-SyncServices = "10.1"
 pyobjc-framework-SystemConfiguration = "10.1"
-pyobjc-framework-SystemExtensions = {version = "10.1", optional = true, markers = "platform_release >= \"19.0\" or extra == \"allbindings\""}
-pyobjc-framework-ThreadNetwork = {version = "10.1", optional = true, markers = "platform_release >= \"22.0\" or extra == \"allbindings\""}
-pyobjc-framework-UniformTypeIdentifiers = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-UserNotifications = {version = "10.1", optional = true, markers = "platform_release >= \"18.0\" or extra == \"allbindings\""}
-pyobjc-framework-UserNotificationsUI = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-VideoSubscriberAccount = {version = "10.1", optional = true, markers = "platform_release >= \"18.0\" or extra == \"allbindings\""}
-pyobjc-framework-VideoToolbox = {version = "10.1", optional = true, markers = "platform_release >= \"12.0\" or extra == \"allbindings\""}
-pyobjc-framework-Virtualization = {version = "10.1", optional = true, markers = "platform_release >= \"20.0\" or extra == \"allbindings\""}
-pyobjc-framework-Vision = {version = "10.1", optional = true, markers = "platform_release >= \"17.0\" or extra == \"allbindings\""}
+pyobjc-framework-SystemExtensions = {version = "10.1", markers = "platform_release >= \"19.0\""}
+pyobjc-framework-ThreadNetwork = {version = "10.1", markers = "platform_release >= \"22.0\""}
+pyobjc-framework-UniformTypeIdentifiers = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-UserNotifications = {version = "10.1", markers = "platform_release >= \"18.0\""}
+pyobjc-framework-UserNotificationsUI = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-VideoSubscriberAccount = {version = "10.1", markers = "platform_release >= \"18.0\""}
+pyobjc-framework-VideoToolbox = {version = "10.1", markers = "platform_release >= \"12.0\""}
+pyobjc-framework-Virtualization = {version = "10.1", markers = "platform_release >= \"20.0\""}
+pyobjc-framework-Vision = {version = "10.1", markers = "platform_release >= \"17.0\""}
 pyobjc-framework-WebKit = "10.1"
 
 [package.extras]
@@ -3472,4 +3472,4 @@ files = [
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.11"
-content-hash = "efd1d82e3ac6454d80deb450546b5545ee91994fe0d6d633623ca31d0855f7ae"
+content-hash = "278b2aaee427951b41b1e80fc7fc56fc995706b54b3847fea071fe443f92eb6f"

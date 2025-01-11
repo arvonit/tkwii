@@ -11,7 +11,7 @@ pygame = "^2.5.2"
 torch = "^2.1.2"
 numpy = "^1.26.2"
 pyautogui = "^0.9.54"
-pyobjc = {extras = ["allbindings"], version = "^10.1"}
+pyobjc = {version = "^10.1"}
 mss = "^9.0.1"
 
 

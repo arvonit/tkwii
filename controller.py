@@ -74,7 +74,8 @@ class Stick(IntEnum):
 
 
 class DolphinController:
-    """Class allowing user to send controller inputs to Dolphin programmatically using fifo pipes.
+    """Class allowing user to send controller inputs to Dolphin programmatically using
+    fifo pipes.
 
     Note:
         Currently only functional on Linux operating systems. See below for more info:
